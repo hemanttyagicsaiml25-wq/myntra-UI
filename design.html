@@ -1,0 +1,307 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Myntra Fashion UI</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f6f6f6;
+}
+
+/* NAVBAR */
+
+.navbar{
+position:sticky;
+top:0;
+background:white;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:15px 60px;
+box-shadow:0 2px 10px rgba(0,0,0,0.08);
+z-index:100;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#ff3f6c;
+}
+
+.menu a{
+margin:0 18px;
+text-decoration:none;
+color:#222;
+font-weight:600;
+}
+
+.menu a:hover{
+color:#ff3f6c;
+}
+
+.search{
+background:#f0f0f0;
+padding:8px 12px;
+border-radius:5px;
+}
+
+.search input{
+border:none;
+background:transparent;
+outline:none;
+width:200px;
+}
+
+.icons i{
+margin-left:20px;
+font-size:18px;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+width:90%;
+margin:25px auto;
+position:relative;
+}
+
+.hero img{
+width:100%;
+border-radius:10px;
+}
+
+.hero-text{
+position:absolute;
+bottom:30px;
+left:40px;
+color:white;
+font-size:34px;
+font-weight:bold;
+}
+
+/* CATEGORY */
+
+.categories{
+width:90%;
+margin:auto;
+margin-top:40px;
+}
+
+.categories h2{
+margin-bottom:20px;
+}
+
+.category-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.category-card{
+position:relative;
+border-radius:10px;
+overflow:hidden;
+cursor:pointer;
+}
+
+.category-card img{
+width:100%;
+height:250px;
+object-fit:cover;
+transition:0.4s;
+}
+
+.category-card:hover img{
+transform:scale(1.05);
+}
+
+.category-title{
+position:absolute;
+bottom:10px;
+left:15px;
+background:rgba(0,0,0,0.6);
+color:white;
+padding:8px 14px;
+border-radius:5px;
+font-weight:bold;
+}
+
+/* PRODUCT SECTION */
+
+.section{
+width:90%;
+margin:50px auto;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.product{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 3px 10px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.product:hover{
+transform:translateY(-6px);
+}
+
+.product img{
+width:100%;
+height:260px;
+object-fit:cover;
+}
+
+.product-info{
+padding:15px;
+}
+
+.brand{
+font-weight:bold;
+margin-bottom:5px;
+}
+
+.price{
+color:#ff3f6c;
+font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:60px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+
+<div class="logo">Myntra</div>
+
+<div class="menu">
+<a href="#">Men</a>
+<a href="#">Women</a>
+<a href="#">Kids</a>
+<a href="#">Beauty</a>
+</div>
+
+<div class="search">
+<input type="text" placeholder="Search products">
+</div>
+
+<div class="icons">
+<i class="fa fa-user"></i>
+<i class="fa fa-heart"></i>
+<i class="fa fa-shopping-bag"></i>
+</div>
+
+</div>
+
+
+<div class="hero">
+<img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d">
+<div class="hero-text">New Fashion Collection</div>
+</div>
+
+
+<div class="categories">
+
+<h2>Shop By Category</h2>
+
+<div class="category-grid">
+
+<div class="category-card">
+<img src="https://images.unsplash.com/photo-1520975916090-3105956dac38">
+<div class="category-title">Men</div>
+</div>
+
+<div class="category-card">
+<img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8">
+<div class="category-title">Women</div>
+</div>
+
+<div class="category-card">
+<img src="https://images.unsplash.com/photo-1503919545889-aef636e10ad4">
+<div class="category-title">Kids</div>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="section">
+
+<h2>Trending Products</h2>
+
+<div class="products">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab">
+<div class="product-info">
+<div class="brand">Casual T-Shirt</div>
+<div class="price">₹799</div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+<div class="product-info">
+<div class="brand">Running Shoes</div>
+<div class="price">₹3499</div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552">
+<div class="product-info">
+<div class="brand">Stylish Dress</div>
+<div class="price">₹1999</div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
+<div class="product-info">
+<div class="brand">Smart Watch</div>
+<div class="price">₹2599</div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+
+<footer>
+Fashion UI Demo • HTML + CSS
+</footer>
+
+</body>
+</html>
+```
